@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h2> Catching things that aren't in the right form. </h2>
+        <p> We can catch errors using the power of catch err </p>
+        <p> Example is shown below. </p>
+        <p id="result"></p>
+        <script>
+            product = (a,b) => a*b;
+            try {
+                document.getElementById("result").innerHTML = b;
+            }
+            catch(err) {
+                document.getElementById("result").innerHTML = err.message;
+            }
+            </script>
+            </body>
+            </html>
